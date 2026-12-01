@@ -7,7 +7,7 @@
 - 🎯 I’m a **Front End Web Developer** passionate about making error-free websites with **100% client satisfaction**.  
 - 💡 I love to learn new technologies and share my knowledge with others.  
 - 🧠 Currently exploring **Next.js** and **TypeScript**.  
-- 💬 Ask me about **HTML, CSS, JavaScript, React, and UI Design**.  
+- 💬 Ask me about **HTML, CSS, Tailwind CSS, Bootstrap 5, JavaScript, React, and UI Design**.  
 - 📧 Reach me at: **mdabubakkarsiddikcods@gmail.com**
 
 ---
